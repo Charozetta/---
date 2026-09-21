@@ -90,4 +90,4 @@ To reproduce the pipeline (assuming you have preprocessed text chunks):
 If you find this work useful for your research, please consider citing the thesis or reaching out for collaboration.
 
 **Author:** Iuliia Kozina  
-**Email:** [juliakozina@gmail.com]
+**Email:** [contact@gnodus.ai]
